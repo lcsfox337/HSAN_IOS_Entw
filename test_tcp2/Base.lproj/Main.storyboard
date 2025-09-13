@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="WM0-sN-UGh">
+    <device id="iPad13_0rounded" orientation="portrait" layout="fullscreen" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="iOS_Crypto_1" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="1032" height="1376"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <scrollView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" ambiguous="YES" translatesAutoresizingMaskIntoConstraints="NO" id="2EC-2O-OwF">
+                                <rect key="frame" x="16" y="206" width="996" height="1150"/>
+                                <subviews>
+                                    <stackView opaque="NO" contentMode="scaleToFill" ambiguous="YES" axis="vertical" spacing="24" translatesAutoresizingMaskIntoConstraints="NO" id="yrM-Jg-6Jx">
+                                        <rect key="frame" x="8" y="8" width="250" height="56"/>
+                                    </stackView>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="bottom" secondItem="yrM-Jg-6Jx" secondAttribute="bottom" constant="8" id="Jna-lE-Fwh"/>
+                                    <constraint firstItem="yrM-Jg-6Jx" firstAttribute="leading" secondItem="2EC-2O-OwF" secondAttribute="leading" constant="8" id="QQ6-oq-nSV"/>
+                                    <constraint firstAttribute="trailing" secondItem="yrM-Jg-6Jx" secondAttribute="trailing" constant="8" id="a4Y-u3-Tf5"/>
+                                    <constraint firstAttribute="width" constant="361" id="dZl-8j-SaZ"/>
+                                    <constraint firstItem="yrM-Jg-6Jx" firstAttribute="top" secondItem="2EC-2O-OwF" secondAttribute="top" constant="8" id="xm1-ro-Jue"/>
+                                </constraints>
+                                <viewLayoutGuide key="contentLayoutGuide" id="Xv5-O3-Y9r"/>
+                                <viewLayoutGuide key="frameLayoutGuide" id="ioh-zp-cpw"/>
+                            </scrollView>
+                            <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" highlighted="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="guh-Uh-Cy7">
+                                <rect key="frame" x="817" y="137" width="78" height="35"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <state key="normal" title="Button"/>
+                                <buttonConfiguration key="configuration" style="plain" title="Search"/>
+                                <connections>
+                                    <action selector="debugButton1:" destination="BYZ-38-t0r" eventType="touchUpInside" id="aXF-q3-Rce"/>
+                                </connections>
+                            </button>
+                            <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" fixedFrame="YES" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="roundedRect" placeholder="Search for Coin" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="Z9c-EB-tcw">
+                                <rect key="frame" x="83" y="138" width="455" height="34"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <fontDescription key="fontDescription" type="system" pointSize="14"/>
+                                <textInputTraits key="textInputTraits" autocorrectionType="no" spellCheckingType="no" smartDashesType="no" smartInsertDeleteType="no" smartQuotesType="no"/>
+                            </textField>
+                            <stackView opaque="NO" contentMode="scaleToFill" ambiguous="YES" spacing="190" translatesAutoresizingMaskIntoConstraints="NO" id="PT3-Ty-hQ1">
+                                <rect key="frame" x="20" y="138" width="128" height="34"/>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <constraints>
+                            <constraint firstItem="PT3-Ty-hQ1" firstAttribute="top" secondItem="6Tk-OE-BBY" secondAttribute="top" constant="64" id="7w2-Bj-k6e"/>
+                            <constraint firstItem="2EC-2O-OwF" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="topMargin" constant="106" id="z2H-9h-6IR"/>
+                            <constraint firstItem="2EC-2O-OwF" firstAttribute="bottom" secondItem="8bC-Xf-vdC" secondAttribute="bottomMargin" id="zkm-Dm-kxw"/>
+                        </constraints>
+                    </view>
+                    <navigationItem key="navigationItem" id="tBy-PH-etU" propertyAccessControl="all"/>
+                    <connections>
+                        <outlet property="BTC" destination="TW6-XX-7Zm" id="tmU-Zh-hqS"/>
+                        <outlet property="VCoinStack" destination="yrM-Jg-6Jx" id="m04-Fz-6Ql"/>
+                        <outlet property="coinSearchText" destination="Z9c-EB-tcw" id="GR2-9t-2Uy"/>
+                        <outlet property="debugB" destination="guh-Uh-Cy7" id="xCv-Zh-sHK"/>
+                        <outlet property="scrollView" destination="2EC-2O-OwF" id="T5l-PC-gBd"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="1040.1162790697674" y="-27.470930232558139"/>
+        </scene>
+        <!--View-->
+        <scene sceneID="Ey4-Qa-oxC">
+            <objects>
+                <viewController id="o5A-zw-eQz" customClass="BTCView" customModule="iOS_Crypto_1" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="cNm-lU-eBo">
+                        <rect key="frame" x="0.0" y="0.0" width="1032" height="1376"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <stackView opaque="NO" contentMode="scaleToFill" distribution="fillEqually" alignment="center" id="TW6-XX-7Zm">
+                                <rect key="frame" x="9" y="408" width="375" height="34.333333333333258"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                                <subviews>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="arrowshape.down.circle" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="d2k-Bt-7TY">
+                                        <rect key="frame" x="0.0" y="7.5" width="75" height="19"/>
+                                    </imageView>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="arrowshape.up.circle" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="23Q-Cd-FuA">
+                                        <rect key="frame" x="75" y="7.5" width="75" height="19"/>
+                                    </imageView>
+                                    <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" image="arrowshape.right.circle" catalog="system" translatesAutoresizingMaskIntoConstraints="NO" id="x3w-AI-c7v">
+                                        <rect key="frame" x="150" y="7.5" width="75" height="19"/>
+                                    </imageView>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Ka3-Ka-Vra">
+                                        <rect key="frame" x="225" y="7" width="75" height="20.5"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                    <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="rJL-S9-CLw">
+                                        <rect key="frame" x="300" y="0.0" width="75" height="34.5"/>
+                                        <state key="normal" title="Button" backgroundImage="arrowshape.right.circle" catalog="system"/>
+                                        <buttonConfiguration key="configuration" style="plain" title="Button"/>
+                                        <connections>
+                                            <segue destination="o5A-zw-eQz" kind="show" id="v6o-zG-ve9"/>
+                                        </connections>
+                                    </button>
+                                </subviews>
+                                <viewLayoutGuide key="safeArea" id="uoX-4B-6uD"/>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="O4j-bx-Xge"/>
+                        <color key="backgroundColor" systemColor="systemGreenColor"/>
+                    </view>
+                    <navigationItem key="navigationItem" id="tJZ-Tl-slc"/>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="KUv-uY-r64" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="2362.5954198473282" y="-561.26760563380287"/>
+        </scene>
+        <!--Navigation Controller-->
+        <scene sceneID="kV3-4O-T7K">
+            <objects>
+                <navigationController automaticallyAdjustsScrollViewInsets="NO" id="WM0-sN-UGh" sceneMemberID="viewController">
+                    <toolbarItems/>
+                    <navigationBar key="navigationBar" contentMode="scaleToFill" id="olz-df-0hL">
+                        <rect key="frame" x="0.0" y="24" width="1032" height="50"/>
+                        <autoresizingMask key="autoresizingMask"/>
+                    </navigationBar>
+                    <nil name="viewControllers"/>
+                    <toolbar key="toolbar" opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" insetsLayoutMarginsFromSafeArea="NO" id="Bys-ff-KhP">
+                        <autoresizingMask key="autoresizingMask"/>
+                    </toolbar>
+                    <connections>
+                        <segue destination="BYZ-38-t0r" kind="relationship" relationship="rootViewController" id="Zyz-sz-xbt"/>
+                    </connections>
+                </navigationController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="aGi-Ug-0tx" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="113.74045801526717" y="-27.464788732394368"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="arrowshape.down.circle" catalog="system" width="128" height="123"/>
+        <image name="arrowshape.right.circle" catalog="system" width="128" height="123"/>
+        <image name="arrowshape.up.circle" catalog="system" width="128" height="123"/>
+        <systemColor name="systemGreenColor">
+            <color red="0.20392156859999999" green="0.78039215689999997" blue="0.34901960780000002" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
+        </systemColor>
+    </resources>
+</document>
